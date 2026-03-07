@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-08-01
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398597
 **Subject:** Consciousness Studies
@@ -182,4 +182,4 @@ This paper has provided a multi-layered analysis of attention. The foundational 
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *Attention, Consciousness*. TUOS Press. [https://doi.org/10.5281/zenodo.18398597](https://doi.org/10.5281/zenodo.18398597). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
+Dion Fryson, Ph.D. (2024). *Attention, Consciousness*. TUOS Press. [https://doi.org/10.5281/zenodo.18398597](https://doi.org/10.5281/zenodo.18398597). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
